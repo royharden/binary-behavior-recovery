@@ -1,6 +1,6 @@
 # Binary Behavior Recovery
 
-M15 is a private local instrument for studying behavior recovery from owned Linux x86-64 binaries: bounded static evidence, Python candidate proposals, exact differential observations, reduced counterexamples and retained reports.
+M15 is a public research instrument for studying behavior recovery from owned Linux x86-64 binaries: bounded static evidence, Python candidate proposals, exact differential observations, reduced counterexamples and retained reports.
 
 **Selected source construction is complete under Dirty Mode. Runtime and product acceptance remain unverified.** No application, tests, compiler, generator, database, provider or isolated worker ran during this construction. Independent corpus admission and rights are pending; live state is live_not_run. No measured model result or working sandbox is claimed.
 
@@ -22,4 +22,4 @@ Private coordination and activation handoff:
 - ../agentops/runs/M15-DIRTY-20261027/STATUS.md and LEDGER.md
 - ../DEFERRED-VALIDATION.md and ../ROY-DECISIONS-REQUEST.md
 
-Python3.12 and Pydanticv2 are declared; dependencies were not installed or locked. Later activation requires actual dependency resolution, approved isolated workers/toolchain pins, independent author/custodian/rights admission, verified leak/token controls and real deferred checks. No setup command is represented as verified. Original-source licensing remains undecided; no remote, push or publication is authorized. Construction spend: USD0.
+Python3.12 and Pydanticv2 are declared; dependencies were not installed or locked. Later activation requires actual dependency resolution, approved isolated workers/toolchain pins, independent author/custodian/rights admission, verified leak/token controls and real deferred checks. No setup command is represented as verified. The repository is public. Original-source licensing remains undecided; future publication of additional material requires appropriate rights review. Construction spend: USD0.
